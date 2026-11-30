@@ -25,3 +25,12 @@ venv/
 # MkDocs build output
 site/
 ansible/.lab7-db-password
+
+# Terraform
+.terraform/
+*.tfstate*
+*.tfplan
+
+# Lab 09 generated files
+cloud/lambda/fn.zip
+out.json
